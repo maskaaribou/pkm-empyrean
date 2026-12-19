@@ -1165,6 +1165,21 @@ a {
   }
 }
 
+.nouveausujet {
+    display: inline-block;
+}
+
+.nouveauperso {
+    display: none;
+}
+
+#main-content:has(a[href*="f3"]) .nouveauperso {
+    display: inline-block !important;
+}
+
+#main-content:has(a[href*="f3"]) .nouveausujet {
+    display: none !important;
+}
 
 
 .main_forum {display: none}
