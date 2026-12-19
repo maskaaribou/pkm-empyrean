@@ -670,6 +670,10 @@ a {
 
 /* THEME SELECTOR */
 
+.color-scheme-toggle {
+    display: none
+}
+
 .theme-selector {
     position: relative;
     display: flex;
