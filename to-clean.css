@@ -671,7 +671,7 @@ a {
 /* THEME SELECTOR */
 
 .color-scheme-toggle {
-    display: none
+    display: none!important
 }
 
 .theme-selector {
